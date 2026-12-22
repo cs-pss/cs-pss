@@ -144,7 +144,7 @@ I believe in continuous learning, practical implementation, and improving my tec
 
 ## 💻 LeetCode
 
-\<p align="center">   \<a href="[https://leetcode.com/](https://leetcode.com/)">     \<img src="[https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Fira%20Code&ext=activity](https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark\&font=Fira%20Code\&ext=activity)" alt="LeetCode Statistics"/>   \</a> \</p>
+\<p align="center">   \<a href="[https://leetcode.com/](https://leetcode.com/u/PratikSupekar_07/)">     \<img src="[https://leetcard.jacoblin.cool/PratikSupekar_07?theme=dark&font=Fira%20Code&ext=activity](https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark\&font=Fira%20Code\&ext=activity)" alt="LeetCode Statistics"/>   \</a> \</p>
 
 ---
 
