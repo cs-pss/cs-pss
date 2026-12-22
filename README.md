@@ -109,7 +109,9 @@ Machine learning model to classify messages as spam or ham.
   <img src="https://github-readme-stats.vercel.app/api?username=cs-pss&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cs-pss&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cs-pss/cs-pss/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+</p>
 ---
 
 ## GitHub Contributions
